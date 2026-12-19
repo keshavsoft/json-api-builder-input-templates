@@ -27,6 +27,9 @@
     "type": "git",
     "url": "git+https://github.com/keshavsoft/json-api-builder-input-templates.git"
   },
+  "bugs": {
+    "url": "https://github.com/keshavsoft/json-api-builder-input-templates/issues"
+  },
   "keywords": [
     "json-api-builder",
     "estree",

@@ -2,7 +2,7 @@ import MonacoEditor from "../../shared/MonacoEditor.js";
 import { JSONPath } from "https://cdn.jsdelivr.net/npm/jsonpath-plus@10.3.0/+esm";
 import getSuggestions from "./suggestions.js";
 
-const bundleUrl = "../../json/v1/index.json";
+const bundleUrl = "../../../json/v1/index.json";
 
 const start = async () => {
     const response = await fetch(bundleUrl);
