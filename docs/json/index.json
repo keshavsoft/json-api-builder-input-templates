@@ -71,6 +71,66 @@
             }
           },
           {
+            "type": "ImportDeclaration",
+            "specifiers": [
+              {
+                "type": "ImportDefaultSpecifier",
+                "local": {
+                  "type": "Identifier",
+                  "name": "JsonFileStore"
+                }
+              }
+            ],
+            "source": {
+              "type": "Literal",
+              "value": "json-file-operations-store",
+              "raw": "\"json-file-operations-store\""
+            }
+          },
+          {
+            "type": "VariableDeclaration",
+            "kind": "const",
+            "declarations": [
+              {
+                "type": "VariableDeclarator",
+                "id": {
+                  "type": "Identifier",
+                  "name": "dataStore"
+                },
+                "init": {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "Identifier",
+                    "name": "JsonFileStore"
+                  },
+                  "arguments": [
+                    {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "dataRoot"
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "./data",
+                            "raw": "\"./data\""
+                          },
+                          "kind": "init",
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
             "type": "VariableDeclaration",
             "kind": "const",
             "declarations": [
@@ -97,6 +157,21 @@
                       "kind": "init",
                       "method": false,
                       "shorthand": false,
+                      "computed": false
+                    },
+                    {
+                      "type": "Property",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "dataStore"
+                      },
+                      "value": {
+                        "type": "Identifier",
+                        "name": "dataStore"
+                      },
+                      "kind": "init",
+                      "method": false,
+                      "shorthand": true,
                       "computed": false
                     }
                   ]
@@ -836,7 +911,7 @@
               "type": "FunctionDeclaration",
               "id": {
                 "type": "Identifier",
-                "name": "routes"
+                "name": "endPoints"
               },
               "params": [
                 {
@@ -864,8 +939,41 @@
                       {
                         "type": "VariableDeclarator",
                         "id": {
+                          "type": "ObjectPattern",
+                          "properties": [
+                            {
+                              "type": "Property",
+                              "key": {
+                                "type": "Identifier",
+                                "name": "dataStore"
+                              },
+                              "value": {
+                                "type": "Identifier",
+                                "name": "dataStore"
+                              },
+                              "kind": "init",
+                              "method": false,
+                              "shorthand": true,
+                              "computed": false
+                            }
+                          ]
+                        },
+                        "init": {
                           "type": "Identifier",
-                          "name": "routes"
+                          "name": "input"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "VariableDeclaration",
+                    "kind": "const",
+                    "declarations": [
+                      {
+                        "type": "VariableDeclarator",
+                        "id": {
+                          "type": "Identifier",
+                          "name": "endPoints"
                         },
                         "init": {
                           "type": "NewExpression",
@@ -882,7 +990,7 @@
                     "type": "ReturnStatement",
                     "argument": {
                       "type": "Identifier",
-                      "name": "routes"
+                      "name": "endPoints"
                     }
                   }
                 ]
@@ -904,6 +1012,8 @@
           0,
           0,
           0,
+          0,
+          1,
           1,
           1,
           1,
