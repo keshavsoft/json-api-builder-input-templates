@@ -4,19 +4,10 @@ Pure, versioned ESTree AST templates and per-file `*.layout.json` spacing metada
 
 ## Links
 
+- **Docs (GitHub Pages):** https://keshavsoft.github.io/json-api-builder-input-templates/
 - **npm:** https://www.npmjs.com/package/json-api-builder-input-templates
 - **GitHub:** https://github.com/keshavsoft/json-api-builder-input-templates
 - **Issues:** https://github.com/keshavsoft/json-api-builder-input-templates/issues
-- **GitHub Pages:** https://keshavsoft.github.io/json-api-builder-input-templates/
-- **Monaco Studio:** https://keshavsoft.github.io/json-api-builder-input-templates/monaco/
-  - **v4 (Latest):** https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v4/
-    - [Complete JSON (JSONPath)](https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v4/json/)
-    - [`app` templates](https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v4/app/) (`sendInput`, `simple`)
-    - [`routes` templates](https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v4/routes/) (`sendInput`, `simple`)
-    - [`end-points` templates](https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v4/end-points/) (`sendInput`)
-  - **v2:** https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v2/
-  - **v1:** https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v1/
-- **JSON Bundle (`v4`):** https://keshavsoft.github.io/json-api-builder-input-templates/json/v4/index.json
 
 ## Install & Usage
 
