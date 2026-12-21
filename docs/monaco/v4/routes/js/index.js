@@ -16,7 +16,11 @@ const start = async () => {
     const groupLayouts = bundle.layouts?.[groupKey] ?? {};
     const flavorKeys = Object.keys(variants);
 
-    document.getElementById("sourceStatusId").textContent = `${bundleUrl} (${bundle.version})`;
+    const resolvedBundleUrl = new URL(bundleUrl, window.location.href).href;
+    const sourceStatusEl = document.getElementById("sourceStatusId");
+    sourceStatusEl.textContent = resolvedBundleUrl;
+    sourceStatusEl.href = resolvedBundleUrl;
+    document.getElementById("srcVersionId").textContent = `src: ${bundle.version}`;
 
     const requestedFlavor = new URLSearchParams(window.location.search).get("flavor");
     const activeFlavor = flavorKeys.includes(requestedFlavor) ? requestedFlavor : flavorKeys[0];

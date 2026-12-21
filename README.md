@@ -9,13 +9,14 @@ Pure, versioned ESTree AST templates and per-file `*.layout.json` spacing metada
 - **Issues:** https://github.com/keshavsoft/json-api-builder-input-templates/issues
 - **GitHub Pages:** https://keshavsoft.github.io/json-api-builder-input-templates/
 - **Monaco Studio:** https://keshavsoft.github.io/json-api-builder-input-templates/monaco/
-  - **v2 (Latest):** https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v2/
-    - [Complete JSON (JSONPath)](https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v2/json/)
-    - [`app` templates](https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v2/app/) (`sendInput`, `simple`)
-    - [`routes` templates](https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v2/routes/) (`sendInput`, `simple`)
-    - [`end-points` templates](https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v2/end-points/) (`sendInput`)
+  - **v4 (Latest):** https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v4/
+    - [Complete JSON (JSONPath)](https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v4/json/)
+    - [`app` templates](https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v4/app/) (`sendInput`, `simple`)
+    - [`routes` templates](https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v4/routes/) (`sendInput`, `simple`)
+    - [`end-points` templates](https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v4/end-points/) (`sendInput`)
+  - **v2:** https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v2/
   - **v1:** https://keshavsoft.github.io/json-api-builder-input-templates/monaco/v1/
-- **JSON Bundle (`v1`):** https://keshavsoft.github.io/json-api-builder-input-templates/json/v1/index.json
+- **JSON Bundle (`v4`):** https://keshavsoft.github.io/json-api-builder-input-templates/json/v4/index.json
 
 ## Install & Usage
 
@@ -36,15 +37,15 @@ const { templates, layouts } = templatesPackage;
 Or fetch directly from GitHub Pages in the browser:
 
 ```js
-import bundle from "https://keshavsoft.github.io/json-api-builder-input-templates/json/v1/index.json" with { type: "json" };
+import bundle from "https://keshavsoft.github.io/json-api-builder-input-templates/json/v4/index.json" with { type: "json" };
 ```
 
 ## Structure
 
-- `src/v1/app/`: `sendInput` and `simple` (`*.estree.json` + `*.layout.json`)
-- `src/v1/routes/`: `sendInput` and `simple` (`*.estree.json` + `*.layout.json`)
-- `src/v1/end-points/`: `sendInput` (`*.estree.json` + `*.layout.json`)
-- `docs/json/`: Published JSON bundles (`v1/index.json` and `index.json`)
+- `src/v4/app/`: `sendInput` and `simple` (`*.estree.json` + `*.layout.json`)
+- `src/v4/routes/`: `sendInput` and `simple` (`*.estree.json` + `*.layout.json`)
+- `src/v4/end-points/`: `sendInput` (`*.estree.json` + `*.layout.json`)
+- `docs/json/`: Published JSON bundles (`v1/`–`v4/` and `index.json`)
 - `docs/monaco/`:
   - `json/` — complete JSON viewer with JSONPath autocomplete (read/search only)
   - `app/` — `app.js` flavors studio

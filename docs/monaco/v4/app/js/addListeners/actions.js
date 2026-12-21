@@ -2,6 +2,37 @@ import printWithLayout from "../printWithLayout.js";
 
 let context = {};
 
+const countLines = (text) => (text === "" ? 0 : text.split(/\r?\n/).length);
+
+const updateLeftFooter = (validityText = null) => {
+    const { editors, state } = context;
+    const footerEl = document.getElementById("leftEditorFooterId");
+    if (!footerEl || !editors?.left) return;
+    const text = editors.left.getValue();
+    const modeLabel = state.activeTab === "ast" ? "AST (ESTree JSON)" : "Layout JSON";
+    let status = validityText;
+    if (!status) {
+        try {
+            JSON.parse(text);
+            status = "valid JSON";
+        } catch {
+            status = "invalid JSON";
+        }
+    }
+    const isOk = status === "valid JSON";
+    const statusClass = isOk ? "editor-footer-status is-ok" : "editor-footer-status is-err";
+    footerEl.innerHTML = `<span>${modeLabel} · ${state.activeFlavor}</span><span class="d-inline-flex align-items-center gap-2"><span>${countLines(text)} lines · ${text.length} chars</span><span class="${statusClass}">${status}</span></span>`;
+};
+
+const updateRightFooter = (jsText, statusText) => {
+    const { state } = context;
+    const footerEl = document.getElementById("rightEditorFooterId");
+    if (!footerEl) return;
+    const isOk = statusText === "built";
+    const statusClass = isOk ? "editor-footer-status is-ok" : "editor-footer-status is-err";
+    footerEl.innerHTML = `<span>JavaScript · ${state.groupLabel} (${state.activeFlavor})</span><span class="d-inline-flex align-items-center gap-2"><span>${countLines(jsText)} lines · ${jsText.length} chars</span><span class="${statusClass}">${statusText}</span></span>`;
+};
+
 const setStatus = (text, tone = "light") => {
     const badge = document.getElementById("statusBadgeId");
     badge.textContent = text;
@@ -67,6 +98,7 @@ export const actions = {
         state.activeTab = "ast";
         editors.left.setValue(state.working.get(state.activeFlavor).astText);
         renderButtons();
+        updateLeftFooter();
     },
 
     showLayoutTabAction: () => {
@@ -76,6 +108,7 @@ export const actions = {
         state.activeTab = "layout";
         editors.left.setValue(state.working.get(state.activeFlavor).layoutText);
         renderButtons();
+        updateLeftFooter();
     },
 
     buildJsAction: () => {
@@ -90,11 +123,16 @@ export const actions = {
             editors.right.setLanguage("javascript");
             editors.right.setValue(jsCode);
             document.getElementById("selectedKeyId").textContent = `${state.groupLabel} · ${state.activeFlavor} → js`;
-            const lineCount = jsCode === "" ? 0 : jsCode.split(/\r?\n/).length;
+            const lineCount = countLines(jsCode);
             setStatus(`${lineCount} lines`, "success");
+            updateLeftFooter("valid JSON");
+            updateRightFooter(jsCode, "built");
         } catch (err) {
             setStatus("invalid json", "danger");
-            editors.right.setValue(`// Error building JS:\n// ${err.message}`);
+            const errorText = `// Error building JS:\n// ${err.message}`;
+            editors.right.setValue(errorText);
+            updateLeftFooter("invalid JSON");
+            updateRightFooter(errorText, "build error");
         }
     },
 
