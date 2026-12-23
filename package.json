@@ -1,6 +1,6 @@
 {
   "name": "json-api-builder-input-templates",
-  "version": "1.3.0",
+  "version": "1.5.1",
   "description": "Versioned ESTree AST templates and per-file layout metadata for KeshavSoft JSON API Builder.",
   "type": "module",
   "main": "./src/index.js",
@@ -37,5 +37,9 @@
     "templates",
     "layout",
     "keshavsoft"
-  ]
+  ],
+  "dependencies": {
+    "json-api-builder-input-templates-app-js": "^1.2.1",
+    "json-api-builder-input-templates-routes-js": "^1.2.1"
+  }
 }
