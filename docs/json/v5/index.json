@@ -878,7 +878,7 @@
                       "column": 15
                     }
                   },
-                  "name": "endPoints"
+                  "name": "hono"
                 },
                 "init": {
                   "type": "NewExpression",
@@ -944,7 +944,7 @@
                   "column": 24
                 }
               },
-              "name": "endPoints"
+              "name": "hono"
             }
           }
         ],
