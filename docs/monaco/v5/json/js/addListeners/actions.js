@@ -23,7 +23,7 @@ const setMatchBadge = (text, tone = "light") => {
     const badge = getMatchCountEl();
     if (!badge) return;
     badge.textContent = text;
-    badge.className = `badge rounded-pill border match-count-badge text-bg-${tone}`;
+    badge.className = `match-count-badge text-bg-${tone}`;
 };
 
 const closeSuggestions = () => {
@@ -119,20 +119,31 @@ const runQuery = ({ strict = true } = {}) => {
     const jsonPath = input.value.trim();
     if (!jsonPath) {
         setMatchBadge("enter path", "light");
+        getSelectedPathEl().textContent = "Result";
+        context.editors.resultJson.set("[]");
         return;
     }
 
     let fullJson;
     try {
         fullJson = parseFullJson();
-    } catch (err) {
+    } catch {
         setMatchBadge("invalid json", "danger");
-        if (strict) context.editors.resultJson.set(`Invalid JSON:\n${err.message}`);
+        context.editors.resultJson.set("[]");
         return;
     }
 
     if (jsonPath.endsWith(".") || jsonPath.endsWith("[")) {
         setMatchBadge("choose key", "light");
+        const parentPath = jsonPath.slice(0, -1);
+        try {
+            const matches = JSONPath({ path: parentPath || "$", json: fullJson });
+            const output = matches.length === 1 ? matches[0] : matches;
+            context.editors.resultJson.set(JSON.stringify(output, null, 2));
+            getSelectedPathEl().textContent = parentPath || "$";
+        } catch {
+            context.editors.resultJson.set("[]");
+        }
         return;
     }
 
@@ -168,6 +179,12 @@ export const actions = {
     queryJsonPathAction: () => {
         runQuery({ strict: true });
         closeSuggestions();
+    },
+
+    sourceJsonChangedAction: () => {
+        if (document.activeElement === getInputEl()) updateSuggestions();
+        else closeSuggestions();
+        runQuery({ strict: false });
     },
 
     copyResultAction: (_event, matchElement) => {

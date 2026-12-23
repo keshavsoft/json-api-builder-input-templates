@@ -4,7 +4,8 @@ const startFunc = async (initialResult = {}) => {
     const editor = new MonacoEditor({
         elementId: "resultJsonEditorId",
         language: "json",
-        value: JSON.stringify(initialResult, null, 2)
+        value: JSON.stringify(initialResult, null, 2),
+        options: { readOnly: true }
     });
 
     return editor.initialize();
