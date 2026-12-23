@@ -1,0 +1,774 @@
+{
+  "type": "Program",
+  "start": 0,
+  "end": 282,
+  "loc": {
+    "start": {
+      "line": 1,
+      "column": 0
+    },
+    "end": {
+      "line": 7,
+      "column": 2
+    }
+  },
+  "body": [
+    {
+      "type": "ImportDeclaration",
+      "start": 0,
+      "end": 29,
+      "loc": {
+        "start": {
+          "line": 1,
+          "column": 0
+        },
+        "end": {
+          "line": 1,
+          "column": 29
+        }
+      },
+      "specifiers": [
+        {
+          "type": "ImportDefaultSpecifier",
+          "start": 7,
+          "end": 11,
+          "loc": {
+            "start": {
+              "line": 1,
+              "column": 7
+            },
+            "end": {
+              "line": 1,
+              "column": 11
+            }
+          },
+          "local": {
+            "type": "Identifier",
+            "start": 7,
+            "end": 11,
+            "loc": {
+              "start": {
+                "line": 1,
+                "column": 7
+              },
+              "end": {
+                "line": 1,
+                "column": 11
+              }
+            },
+            "name": "path"
+          }
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "start": 17,
+        "end": 28,
+        "loc": {
+          "start": {
+            "line": 1,
+            "column": 17
+          },
+          "end": {
+            "line": 1,
+            "column": 28
+          }
+        },
+        "value": "node:path",
+        "raw": "\"node:path\""
+      },
+      "attributes": []
+    },
+    {
+      "type": "ImportDeclaration",
+      "start": 30,
+      "end": 82,
+      "loc": {
+        "start": {
+          "line": 2,
+          "column": 0
+        },
+        "end": {
+          "line": 2,
+          "column": 52
+        }
+      },
+      "specifiers": [
+        {
+          "type": "ImportSpecifier",
+          "start": 39,
+          "end": 44,
+          "loc": {
+            "start": {
+              "line": 2,
+              "column": 9
+            },
+            "end": {
+              "line": 2,
+              "column": 14
+            }
+          },
+          "imported": {
+            "type": "Identifier",
+            "start": 39,
+            "end": 44,
+            "loc": {
+              "start": {
+                "line": 2,
+                "column": 9
+              },
+              "end": {
+                "line": 2,
+                "column": 14
+              }
+            },
+            "name": "mkdir"
+          },
+          "local": {
+            "type": "Identifier",
+            "start": 39,
+            "end": 44,
+            "loc": {
+              "start": {
+                "line": 2,
+                "column": 9
+              },
+              "end": {
+                "line": 2,
+                "column": 14
+              }
+            },
+            "name": "mkdir"
+          }
+        },
+        {
+          "type": "ImportSpecifier",
+          "start": 46,
+          "end": 55,
+          "loc": {
+            "start": {
+              "line": 2,
+              "column": 16
+            },
+            "end": {
+              "line": 2,
+              "column": 25
+            }
+          },
+          "imported": {
+            "type": "Identifier",
+            "start": 46,
+            "end": 55,
+            "loc": {
+              "start": {
+                "line": 2,
+                "column": 16
+              },
+              "end": {
+                "line": 2,
+                "column": 25
+              }
+            },
+            "name": "writeFile"
+          },
+          "local": {
+            "type": "Identifier",
+            "start": 46,
+            "end": 55,
+            "loc": {
+              "start": {
+                "line": 2,
+                "column": 16
+              },
+              "end": {
+                "line": 2,
+                "column": 25
+              }
+            },
+            "name": "writeFile"
+          }
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "start": 63,
+        "end": 81,
+        "loc": {
+          "start": {
+            "line": 2,
+            "column": 33
+          },
+          "end": {
+            "line": 2,
+            "column": 51
+          }
+        },
+        "value": "node:fs/promises",
+        "raw": "\"node:fs/promises\""
+      },
+      "attributes": []
+    },
+    {
+      "type": "ExportDefaultDeclaration",
+      "start": 84,
+      "end": 281,
+      "loc": {
+        "start": {
+          "line": 4,
+          "column": 0
+        },
+        "end": {
+          "line": 7,
+          "column": 1
+        }
+      },
+      "declaration": {
+        "type": "FunctionDeclaration",
+        "start": 99,
+        "end": 281,
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 15
+          },
+          "end": {
+            "line": 7,
+            "column": 1
+          }
+        },
+        "id": {
+          "type": "Identifier",
+          "start": 114,
+          "end": 122,
+          "loc": {
+            "start": {
+              "line": 4,
+              "column": 30
+            },
+            "end": {
+              "line": 4,
+              "column": 38
+            }
+          },
+          "name": "writeAll"
+        },
+        "expression": false,
+        "generator": false,
+        "async": true,
+        "params": [
+          {
+            "type": "Identifier",
+            "start": 123,
+            "end": 135,
+            "loc": {
+              "start": {
+                "line": 4,
+                "column": 39
+              },
+              "end": {
+                "line": 4,
+                "column": 51
+              }
+            },
+            "name": "dataFilePath"
+          },
+          {
+            "type": "Identifier",
+            "start": 137,
+            "end": 141,
+            "loc": {
+              "start": {
+                "line": 4,
+                "column": 53
+              },
+              "end": {
+                "line": 4,
+                "column": 57
+              }
+            },
+            "name": "rows"
+          }
+        ],
+        "body": {
+          "type": "BlockStatement",
+          "start": 143,
+          "end": 281,
+          "loc": {
+            "start": {
+              "line": 4,
+              "column": 59
+            },
+            "end": {
+              "line": 7,
+              "column": 1
+            }
+          },
+          "body": [
+            {
+              "type": "ExpressionStatement",
+              "start": 147,
+              "end": 208,
+              "loc": {
+                "start": {
+                  "line": 5,
+                  "column": 2
+                },
+                "end": {
+                  "line": 5,
+                  "column": 63
+                }
+              },
+              "expression": {
+                "type": "AwaitExpression",
+                "start": 147,
+                "end": 207,
+                "loc": {
+                  "start": {
+                    "line": 5,
+                    "column": 2
+                  },
+                  "end": {
+                    "line": 5,
+                    "column": 62
+                  }
+                },
+                "argument": {
+                  "type": "CallExpression",
+                  "start": 153,
+                  "end": 207,
+                  "loc": {
+                    "start": {
+                      "line": 5,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 5,
+                      "column": 62
+                    }
+                  },
+                  "callee": {
+                    "type": "Identifier",
+                    "start": 153,
+                    "end": 158,
+                    "loc": {
+                      "start": {
+                        "line": 5,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 5,
+                        "column": 13
+                      }
+                    },
+                    "name": "mkdir"
+                  },
+                  "arguments": [
+                    {
+                      "type": "CallExpression",
+                      "start": 159,
+                      "end": 185,
+                      "loc": {
+                        "start": {
+                          "line": 5,
+                          "column": 14
+                        },
+                        "end": {
+                          "line": 5,
+                          "column": 40
+                        }
+                      },
+                      "callee": {
+                        "type": "MemberExpression",
+                        "start": 159,
+                        "end": 171,
+                        "loc": {
+                          "start": {
+                            "line": 5,
+                            "column": 14
+                          },
+                          "end": {
+                            "line": 5,
+                            "column": 26
+                          }
+                        },
+                        "object": {
+                          "type": "Identifier",
+                          "start": 159,
+                          "end": 163,
+                          "loc": {
+                            "start": {
+                              "line": 5,
+                              "column": 14
+                            },
+                            "end": {
+                              "line": 5,
+                              "column": 18
+                            }
+                          },
+                          "name": "path"
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "start": 164,
+                          "end": 171,
+                          "loc": {
+                            "start": {
+                              "line": 5,
+                              "column": 19
+                            },
+                            "end": {
+                              "line": 5,
+                              "column": 26
+                            }
+                          },
+                          "name": "dirname"
+                        },
+                        "computed": false,
+                        "optional": false
+                      },
+                      "arguments": [
+                        {
+                          "type": "Identifier",
+                          "start": 172,
+                          "end": 184,
+                          "loc": {
+                            "start": {
+                              "line": 5,
+                              "column": 27
+                            },
+                            "end": {
+                              "line": 5,
+                              "column": 39
+                            }
+                          },
+                          "name": "dataFilePath"
+                        }
+                      ],
+                      "optional": false
+                    },
+                    {
+                      "type": "ObjectExpression",
+                      "start": 187,
+                      "end": 206,
+                      "loc": {
+                        "start": {
+                          "line": 5,
+                          "column": 42
+                        },
+                        "end": {
+                          "line": 5,
+                          "column": 61
+                        }
+                      },
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "start": 189,
+                          "end": 204,
+                          "loc": {
+                            "start": {
+                              "line": 5,
+                              "column": 44
+                            },
+                            "end": {
+                              "line": 5,
+                              "column": 59
+                            }
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "key": {
+                            "type": "Identifier",
+                            "start": 189,
+                            "end": 198,
+                            "loc": {
+                              "start": {
+                                "line": 5,
+                                "column": 44
+                              },
+                              "end": {
+                                "line": 5,
+                                "column": 53
+                              }
+                            },
+                            "name": "recursive"
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "start": 200,
+                            "end": 204,
+                            "loc": {
+                              "start": {
+                                "line": 5,
+                                "column": 55
+                              },
+                              "end": {
+                                "line": 5,
+                                "column": 59
+                              }
+                            },
+                            "value": true,
+                            "raw": "true"
+                          },
+                          "kind": "init"
+                        }
+                      ]
+                    }
+                  ],
+                  "optional": false
+                }
+              }
+            },
+            {
+              "type": "ExpressionStatement",
+              "start": 211,
+              "end": 279,
+              "loc": {
+                "start": {
+                  "line": 6,
+                  "column": 2
+                },
+                "end": {
+                  "line": 6,
+                  "column": 70
+                }
+              },
+              "expression": {
+                "type": "AwaitExpression",
+                "start": 211,
+                "end": 278,
+                "loc": {
+                  "start": {
+                    "line": 6,
+                    "column": 2
+                  },
+                  "end": {
+                    "line": 6,
+                    "column": 69
+                  }
+                },
+                "argument": {
+                  "type": "CallExpression",
+                  "start": 217,
+                  "end": 278,
+                  "loc": {
+                    "start": {
+                      "line": 6,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 6,
+                      "column": 69
+                    }
+                  },
+                  "callee": {
+                    "type": "Identifier",
+                    "start": 217,
+                    "end": 226,
+                    "loc": {
+                      "start": {
+                        "line": 6,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 6,
+                        "column": 17
+                      }
+                    },
+                    "name": "writeFile"
+                  },
+                  "arguments": [
+                    {
+                      "type": "Identifier",
+                      "start": 227,
+                      "end": 239,
+                      "loc": {
+                        "start": {
+                          "line": 6,
+                          "column": 18
+                        },
+                        "end": {
+                          "line": 6,
+                          "column": 30
+                        }
+                      },
+                      "name": "dataFilePath"
+                    },
+                    {
+                      "type": "BinaryExpression",
+                      "start": 241,
+                      "end": 277,
+                      "loc": {
+                        "start": {
+                          "line": 6,
+                          "column": 32
+                        },
+                        "end": {
+                          "line": 6,
+                          "column": 68
+                        }
+                      },
+                      "left": {
+                        "type": "CallExpression",
+                        "start": 241,
+                        "end": 270,
+                        "loc": {
+                          "start": {
+                            "line": 6,
+                            "column": 32
+                          },
+                          "end": {
+                            "line": 6,
+                            "column": 61
+                          }
+                        },
+                        "callee": {
+                          "type": "MemberExpression",
+                          "start": 241,
+                          "end": 255,
+                          "loc": {
+                            "start": {
+                              "line": 6,
+                              "column": 32
+                            },
+                            "end": {
+                              "line": 6,
+                              "column": 46
+                            }
+                          },
+                          "object": {
+                            "type": "Identifier",
+                            "start": 241,
+                            "end": 245,
+                            "loc": {
+                              "start": {
+                                "line": 6,
+                                "column": 32
+                              },
+                              "end": {
+                                "line": 6,
+                                "column": 36
+                              }
+                            },
+                            "name": "JSON"
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "start": 246,
+                            "end": 255,
+                            "loc": {
+                              "start": {
+                                "line": 6,
+                                "column": 37
+                              },
+                              "end": {
+                                "line": 6,
+                                "column": 46
+                              }
+                            },
+                            "name": "stringify"
+                          },
+                          "computed": false,
+                          "optional": false
+                        },
+                        "arguments": [
+                          {
+                            "type": "Identifier",
+                            "start": 256,
+                            "end": 260,
+                            "loc": {
+                              "start": {
+                                "line": 6,
+                                "column": 47
+                              },
+                              "end": {
+                                "line": 6,
+                                "column": 51
+                              }
+                            },
+                            "name": "rows"
+                          },
+                          {
+                            "type": "Literal",
+                            "start": 262,
+                            "end": 266,
+                            "loc": {
+                              "start": {
+                                "line": 6,
+                                "column": 53
+                              },
+                              "end": {
+                                "line": 6,
+                                "column": 57
+                              }
+                            },
+                            "value": null,
+                            "raw": "null"
+                          },
+                          {
+                            "type": "Literal",
+                            "start": 268,
+                            "end": 269,
+                            "loc": {
+                              "start": {
+                                "line": 6,
+                                "column": 59
+                              },
+                              "end": {
+                                "line": 6,
+                                "column": 60
+                              }
+                            },
+                            "value": 2,
+                            "raw": "2"
+                          }
+                        ],
+                        "optional": false
+                      },
+                      "operator": "+",
+                      "right": {
+                        "type": "Literal",
+                        "start": 273,
+                        "end": 277,
+                        "loc": {
+                          "start": {
+                            "line": 6,
+                            "column": 64
+                          },
+                          "end": {
+                            "line": 6,
+                            "column": 68
+                          }
+                        },
+                        "value": "\n",
+                        "raw": "\"\\n\""
+                      }
+                    }
+                  ],
+                  "optional": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "EmptyStatement",
+      "start": 281,
+      "end": 282,
+      "loc": {
+        "start": {
+          "line": 7,
+          "column": 1
+        },
+        "end": {
+          "line": 7,
+          "column": 2
+        }
+      }
+    }
+  ],
+  "sourceType": "module"
+}

@@ -1,6 +1,6 @@
 {
   "name": "json-api-builder-input-templates",
-  "version": "1.5.3",
+  "version": "1.6.1",
   "description": "Versioned ESTree AST templates and per-file layout metadata for KeshavSoft JSON API Builder.",
   "type": "module",
   "main": "./src/index.js",
